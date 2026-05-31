@@ -23,6 +23,6 @@ spec:
     spec:
       containers:
         - name: fb-pod-cont
-          image: devopshubg333/batch16:20
+          image: prudhvimaheshwaram/prudhviimages:20
           ports:
             - containerPort: 8080
